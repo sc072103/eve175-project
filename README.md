@@ -135,3 +135,11 @@ PASS: single sequence
 PASS: missing argument
 PASS: missing file
 ```
+
+---
+
+## Academic Integrity / AI Assistance
+
+AI assistance was used for debugging  and drafting documentation for this project. 
+AI helped explain the Bash/AWK logic, troubleshoot script errors, and suggest test cases. 
+All submitted code was reviewed, tested, and understood before submission.
