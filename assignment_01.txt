@@ -1,0 +1,51 @@
+FASTA Sequence Length Calculator
+================================================================================
+
+SCRIPT PURPOSE AND REQUIRED FEATURES
+-------------------------------------
+Write a bash script called fasta_lengths.sh that reads a FASTA file and prints
+the name and sequence length of each entry. The script should:
+
+- Accept a FASTA filename as its only argument
+- Skip header lines (lines starting with >) and extract the sequence name
+  (the first word after >)
+- Concatenate multi-line sequences and compute the length of each
+- Print one line per sequence: the name followed by a tab and the length
+- Print the total number of sequences on the last line
+- Exit with an error message if no argument is given or the file does not exist
+
+EXPECTED INPUT AND OUTPUT
+--------------------------
+Input: A FASTA file containing one or more DNA/protein sequences.
+
+Output: Tab-separated lines of sequence name and length, followed by a
+total count line.
+
+EXAMPLE
+-------
+Given the input file sequences.fa:
+
+  >gene1 Homo sapiens actin
+  ATGGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATCG
+  ATCGATCGATCGATCGATCG
+  >gene2 Mus musculus tubulin
+  ATGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTTGGGCCCAAATTT
+
+Running:
+  ./fasta_lengths.sh sequences.fa
+
+Expected output:
+  gene1	80
+  gene2	47
+  Total sequences: 2
+
+SUBMISSION INSTRUCTIONS
+------------------------
+1. Create a public GitHub repository for this assignment.
+2. The repository should contain:
+   - fasta_lengths.sh (the script, executable)
+   - README.md explaining what the script does, how to run it, and any
+     dependencies
+   - test.sh (a test script that creates sample input, runs fasta_lengths.sh,
+     and checks the output against expected results, reporting pass or fail)
+3. Submit the HTTPS URL of your GitHub repository.
